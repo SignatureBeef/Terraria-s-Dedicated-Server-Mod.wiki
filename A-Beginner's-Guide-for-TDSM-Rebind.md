@@ -22,5 +22,5 @@ At the end of the patching process, you are presented with the option to run the
 You may run it by double click on the tdsm.exe file, or from the command line with tdsm.exe.
 ### Linux
 In a terminal emulator, navigate to the TDSM directory and type: mono tdsm.exe
-
+## Server Config File
 If you want to run it without interactively setting up all it's settings each time it starts, you will need to setup a server config file. See below for information of making a new server config file and using it.
