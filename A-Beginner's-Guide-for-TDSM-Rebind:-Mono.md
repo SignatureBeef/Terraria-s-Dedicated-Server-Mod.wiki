@@ -9,4 +9,10 @@ Open a terminal emulator, and run the following as root or superuser. It's easie
 ### Debian
 	su
 	apt-get install mono-complete
->Optional: You need a 4.0 compatible run time. If you get mscorlib errors then this is a sure sign. So you can add `--runtime=4.0` before tdsm.exe in that case.
+
+## Running The Server With Mono
+This is very easy, all you need to do is append `mono` before typing `./tdsm.exe`.
+
+For example:
+`mono ./tdsm.exe`
+>Optional: You need a 4.0 compatible run time. If you get mscorlib errors then this is a sure sign. So you can add `--runtime=4.0` before `./tdsm.exe` in that case.
