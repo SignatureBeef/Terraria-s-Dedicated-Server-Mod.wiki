@@ -1,0 +1,26 @@
+# Step 1: Obtaining Server Files
+The first thing you will need to do is get the required files.
+## TDSM
+You can find the files needed for TDSM here.
+https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/tree/master/Binaries
+## Official
+You also need the official dedicated server. TDSM-Rebind patches it to allow the modified behavior. YOu can find it in your Terraria game directory, or you can download it from here.
+https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/tree/master/Official
+# Step 2: Patch The Official Server
+In this step the official server will be patched to allow the modified functionality, to make TDSM.
+## 2a) Place all downloaded files together.
+The TDSM files you download and the official server files should all be placed together in the same directory.
+## 2b) Patch It
+### Windows
+Double click the tdsm-patcher.exe file, or in the command prompt type  tdsm-patcher.exe and press enter.
+### Linux
+Mono is requires to run the patcher on linux. If you don't have it or don't want it, you can do it in windows. If you want to get mono, see below for detailed information on getting mono.
+Run the tdsm-patcher.exe with mono. You can do it in a terminal emulator like so: mono  tdsm-patcher.exe
+# Step 3: Run It
+At the end of the patching process, you are presented with the option to run the server. YOu can do that, or choose not to and run it yourself. Of course later, you will not patch it again, so you will need to know how to run it.
+### Windows
+You may run it by double click on the tdsm.exe file, or from the command line with tdsm.exe.
+### Linux
+In a terminal emulator, navigate to the TDSM directory and type: mono tdsm.exe
+
+If you want to run it without interactively setting up all it's settings each time it starts, you will need to setup a server config file. See below for information of making a new server config file and using it.
