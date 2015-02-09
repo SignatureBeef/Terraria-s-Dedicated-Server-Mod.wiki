@@ -132,4 +132,7 @@ public static void MyCustomCommandCallback(ISender sender, string args)
 ### Additional references for plugin developers (WIP)
 * [ArgumentList](javascript::alert("Sorry - this is being implemented"))
 * [DataRegister](javascript::alert("Sorry - this is being implemented"))
+* [HookContext](javascript::alert("Sorry - this is being implemented"))
+* [HookOrder](javascript::alert("Sorry - this is being implemented"))
+* [Tools](javascript::alert("Sorry - this is being implemented"))
 
