@@ -3,7 +3,7 @@ The first thing you will need to do is get the required files.
 ### TDSM
 You can find the TDSM download on the [Download Page](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/releases). Click the green button to get the actual files you'll need, you _do not_ need the source.
 ### Official
-You also need the official dedicated server. TDSM-Rebind patches it to allow the modified behavior. You can find it in your Terraria game directory, or you can [Download It](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/tree/master/Official). All you really need is the **TerrariaServer.exe** file, although the **serverconfig.txt** file can be used as a template for configuring your server. _See [Server Configuration](http://example.com) for more information on that._
+You also need the official dedicated server. TDSM-Rebind patches it to allow the modified behavior. You can find it in your Terraria game directory, or you can [Download It](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/tree/master/Official). All you really need is the **TerrariaServer.exe** file, although the **serverconfig.txt** file can be used as a template for configuring your server. _See [Server Configuration](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/wiki/A-Beginner%27s-Guide-for-TDSM-Rebind:-Server-Configuration) for more information on that._
 ___
 ## Step 2: Patch The Official Server
 In this step the official server will be patched to allow the modified functionality, to make TDSM.
@@ -27,4 +27,4 @@ You may run it by double click on the **tdsm.exe** file, or from the command lin
 
 In a terminal emulator, navigate to the TDSM directory and type: **mono tdsm.exe**
 ### Server Config File
-If you want to run it without interactively setting up all it's settings each time it starts, you will need to setup a server config file. See [Server Configuration](http://example.com) for information of making a new server config file and using it.
+If you want to run it without interactively setting up all it's settings each time it starts, you will need to setup a server config file. See [Server Configuration](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/wiki/A-Beginner%27s-Guide-for-TDSM-Rebind:-Server-Configuration) for information of making a new server config file and using it.
