@@ -15,7 +15,8 @@ The TDSM files you download and the official server files should all be placed t
 ### Windows
 Double click the tdsm-patcher.exe file, or in the command prompt type  tdsm-patcher.exe and press enter.
 ### Linux
-Mono is requires to run the patcher on linux. If you don't have it or don't want it, you can do it in windows. If you want to get mono, see below for detailed information on getting mono.
+>Requirement: Mono is required to run the patcher on Linux. If you don't have it or don't want it, you can do it in windows. If you want to get mono, see below for information about mono.
+
 Run the tdsm-patcher.exe with mono. You can do it in a terminal emulator like so: mono  tdsm-patcher.exe
 ___
 # Step 3: Run It
@@ -23,6 +24,8 @@ At the end of the patching process, you are presented with the option to run the
 ### Windows
 You may run it by double click on the tdsm.exe file, or from the command line with tdsm.exe.
 ### Linux
+>Requirement: Mono is required to run the server on Linux. Please see below for information about mono.
+
 In a terminal emulator, navigate to the TDSM directory and type: mono tdsm.exe
 ## Server Config File
 If you want to run it without interactively setting up all it's settings each time it starts, you will need to setup a server config file. See below for information of making a new server config file and using it.
