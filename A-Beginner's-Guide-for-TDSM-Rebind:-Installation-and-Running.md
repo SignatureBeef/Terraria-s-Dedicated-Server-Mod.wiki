@@ -14,7 +14,7 @@ Patching is as simple as running any application, and it's completely automated.
 #### Windows
 Double click the **tdsm-patcher.exe** file, or in the command prompt type  **tdsm-patcher.exe** and press enter.
 #### Linux
->Requirement: Mono is required to run the patcher on Linux. If you don't have it or don't want it, you can do it in Windows. If you want to get mono, see the [Mono](http://example.com) page. You will need it to run the server on linux anyway.
+>Requirement: Mono is required to run the patcher on Linux. If you don't have it or don't want it, you can do it in Windows. If you want to get mono, see the [[Mono|A Beginner's Guide for TDSM Rebind: Mono]] page. You will need it to run the server on linux anyway.
 
 Run the **tdsm-patcher.exe** with mono. You can do it in a terminal emulator like so: **mono  tdsm-patcher.exe**
 ___
@@ -23,7 +23,7 @@ At the end of the patching process, you are presented with the option to run the
 #### Windows
 You may run it by double click on the **tdsm.exe** file, or from the command line with **tdsm.exe**.
 #### Linux
->Requirement: Mono is required to run the server on Linux. Please see the [Mono](http://example.com) page.
+>Requirement: Mono is required to run the server on Linux. Please see the [[Mono|A Beginner's Guide for TDSM Rebind: Mono]] page.
 
 In a terminal emulator, navigate to the TDSM directory and type: **mono tdsm.exe**
 ### Server Config File
