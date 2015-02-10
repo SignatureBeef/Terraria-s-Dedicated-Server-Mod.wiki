@@ -130,7 +130,6 @@ public static void MyCustomCommandCallback(ISender sender, string args)
 
 ### Full list of server hooks (WIP)
 * [ConfigurationLine](javascript::alert("Sorry - this is being implemented"))
-* [ConfigurationLine](javascript::alert("Sorry - this is being implemented"))
 * [StartDefaultServer](javascript::alert("Sorry - this is being implemented"))
 * [StatusTextChanged](javascript::alert("Sorry - this is being implemented"))
 * [UpdateServer](javascript::alert("Sorry - this is being implemented"))
