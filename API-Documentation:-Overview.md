@@ -141,4 +141,4 @@ public static void MyCustomCommandCallback(ISender sender, string args)
 * [DataRegister](javascript::alert("Sorry - this is being implemented"))
 * [HookContext](javascript::alert("Sorry - this is being implemented"))
 * [HookOrder](javascript::alert("Sorry - this is being implemented"))
-* [Tools](javascript::alert("Sorry - this is being implemented"))
+* [[Tools|API Class: Tools]]
