@@ -5,8 +5,7 @@
 
 ***
 ## [[API Documentation|API Documentation: Overview]]
-
-### Classes
+**Classes**
 - [[Tools|API Class: Tools]]
 
 
