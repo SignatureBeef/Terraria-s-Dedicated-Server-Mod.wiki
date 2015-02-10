@@ -130,9 +130,13 @@ public static void MyCustomCommandCallback(ISender sender, string args)
 * [ConfigurationLine](javascript::alert("Sorry - this is being implemented"))
 
 ### Additional references for plugin developers (WIP)
+**Examples**
+* [C# Bare bones plugin](javascript::alert("Sorry - this is being implemented"))
+* [LUA plugin examples](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/tree/master/PluginExamples/LUA)
+
+**Classes**
 * [ArgumentList](javascript::alert("Sorry - this is being implemented"))
 * [DataRegister](javascript::alert("Sorry - this is being implemented"))
 * [HookContext](javascript::alert("Sorry - this is being implemented"))
 * [HookOrder](javascript::alert("Sorry - this is being implemented"))
 * [Tools](javascript::alert("Sorry - this is being implemented"))
-
