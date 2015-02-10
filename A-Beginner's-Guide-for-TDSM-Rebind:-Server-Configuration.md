@@ -8,6 +8,6 @@ There are a a few options. You may use a shortcut, use the command line, or use 
 `tdsm.exe -config <config file>`
 Replace `<config file>` with the name of an actual file, for example: `tdsm.exe -config serverconfig.txt`
 ### Linux
->Requirement: Mono is required to run the server on Linux. Please see the [Mono](http://example.com) page.
+>Requirement: Mono is required to run the server on Linux. Please see the [[Mono|A Beginner's Guide for TDSM Rebind: Mono]] page.
 
 On linux, it's basically the same as on windows. You only need to add **mono** to the beginning, before tdsm.exe. For example: `mono tdsm.exe -config <config file>`
