@@ -39,6 +39,8 @@ function YourPlugin.create()
 
     return plg
 end
+
+export = YourPlugin.create() --Ensure this exists, as TDSM needs this to find your plugin
 ```
 
 ### Hooks
