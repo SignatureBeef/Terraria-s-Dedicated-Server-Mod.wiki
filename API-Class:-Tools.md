@@ -3,23 +3,23 @@ The API class `Tools` contains generic functions you will use inside your plugin
 **Namespace location**: tdsm.api
 
 ### Functions
-- [[WriteLine|API Class: Tools.WriteLine()]](string fmt, params object[] args)
-- [[WriteLine|API Class: Tools.WriteLine()]]Exception e)
-- [[SetWriteLineMethod|API Class: Tools.SetWriteLineMethod()]](Action<String, Object[]> method)
-- [[NotifyAllPlayers|API Class: Tools.NotifyAllPlayers()]](string message, Color color, bool writeToConsole = true)
-- [[NotifyAllOps|API Class: Tools.NotifyAllOps()]](string message, bool writeToConsole = true)
-- [[GetPlayerByName|API Class: Tools.GetPlayerByName()]](string name)
 - [[ActiveNPCCount|API Class: Tools.ActiveNPCCount()]]()
-- [[IsValidLocation|API Class: Tools.IsValidLocation()]](Vector2 point, bool defaultResist = true)
 - [[FindPlayerByPart|API Class: Tools.FindPlayerByPart()]]FindPlayerByPart(string partName, bool ignoreCase = true)
-- [[TryGetFirstOnlinePlayer|API Class: Tools.TryGetFirstOnlinePlayer()]](out Player player)
+- [[GetPlayerByName|API Class: Tools.GetPlayerByName()]](string name)
 - [[IsNPCSummoned|API Class: Tools.IsNPCSummoned()]](int type)
 - [[IsNPCSummoned|API Class: Tools.IsNPCSummoned()]](string name)
+- [[IsValidLocation|API Class: Tools.IsValidLocation()]](Vector2 point, bool defaultResist = true)
+- [[NotifyAllOps|API Class: Tools.NotifyAllOps()]](string message, bool writeToConsole = true)
+- [[NotifyAllPlayers|API Class: Tools.NotifyAllPlayers()]](string message, Color color, bool writeToConsole = true)
+- [[SetWriteLineMethod|API Class: Tools.SetWriteLineMethod()]](Action<String, Object[]> method)
 - [[TryFindNPCByName|API Class: Tools.TryFindNPCByName()]](string name, out int id)
+- [[TryGetFirstOnlinePlayer|API Class: Tools.TryGetFirstOnlinePlayer()]](out Player player)
+- [[WriteLine|API Class: Tools.WriteLine()]](string fmt, params object[] args)
+- [[WriteLine|API Class: Tools.WriteLine()]]Exception e)
 
 ### Properties
-- [[AvailableNPCSlots|API Class: Tools.AvailableNPCSlots]]
-- [[UsedNPCSlots|API Class: Tools.UsedNPCSlots]]
 - [[AvailableItemSlots|API Class: Tools.AvailableItemSlots]]
-- [[UsedItemSlots|API Class: Tools.UsedItemSlots]]
+- [[AvailableNPCSlots|API Class: Tools.AvailableNPCSlots]]
 - [[RuntimePlatform|API Class: Tools.RuntimePlatform]]
+- [[UsedItemSlots|API Class: Tools.UsedItemSlots]]
+- [[UsedNPCSlots|API Class: Tools.UsedNPCSlots]]
