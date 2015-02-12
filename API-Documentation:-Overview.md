@@ -130,50 +130,19 @@ public static void MyCustomCommandCallback(ISender sender, string args)
     //Your implementation
 }
 ```
+## Namespace
+* [[tdsm.api|Namespaces: tdsm.api]]
+* [[tdsm.api.Plugin|Namespaces: tdsm.api.Plugin]]
 
-### Full list of server hooks (WIP)
-* [[ConfigurationLine|Hookpoints: ConfigurationLine]]
-* [[StartDefaultServer|Hookpoints: StartDefaultServer]]
-* [[StatusTextChanged|Hookpoints: StatusTextChanged]]
-* [[UpdateServer|Hookpoints: UpdateServer]]
-* [[NewConnection|Hookpoints: NewConnection]]
-* [[ServerStateChange|Hookpoints: ServerStateChange]]
-* [[PluginLoadRequest|Hookpoints: PluginLoadRequest]]
-* [[SendNetData|Hookpoints: SendNetData]]
-* [[ConnectionRequestReceived|Hookpoints: ConnectionRequestReceived]]
-* [[DisconnectReceived|Hookpoints: DisconnectReceived]]
-* [[ServerPassReceived|Hookpoints: ServerPassReceived]]
-* [[PlayerPassReceived|Hookpoints: PlayerPassReceived]]
-* [[PlayerDataReceived|Hookpoints: PlayerDataReceived]]
-* [[StateUpdateReceived|Hookpoints: StateUpdateReceived]]
-* [[InventoryItemReceived|Hookpoints: InventoryItemReceived]]
-* [[ObituaryReceived|Hookpoints: ObituaryReceived]]
-* [[PlayerWorldAlteration|Hookpoints: PlayerWorldAlteration]]
-* [[ProjectileReceived|Hookpoints: ProjectileReceived]]
-* [[ChestOpenReceived|Hookpoints: ChestOpenReceived]]
-* [[PvpSettingReceived|Hookpoints: PvpSettingReceived]]
-* [[PartySettingReceived|Hookpoints: PartySettingReceived]]
-* [[PlayerEnteringGame|Hookpoints: PlayerEnteringGame]]
-* [[PlayerEnteredGame|Hookpoints: PlayerEnteredGame]]
-* [[PlayerLeftGame|Hookpoints: PlayerLeftGame]]
-* [[SignTextSet|HookPoints: SignTextSet]]
-* [[SignTextGet|HookPoints: SignTextGet]]
-* [[PluginsLoaded|Hookpoints: PluginsLoaded]]
-* [[PlayerTriggeredEvent|Hookpoints: PlayerTriggeredEvent]]
-* [[PlayerChat|Hookpoints: PlayerChat]]
-* [[Command|Hookpoints: Command]]
-* [[WorldRequestMessage|Hookpoints: WorldRequestMessage]]
-* [[ProgramStart|Hookpoints: ProgramStart]]
-* [[StartCommandProcessing|Hookpoints: StartCommandProcessing]]
+### Classes
+* [[Tools|API Class: Tools]]
+* [[HookPoints|API-Class: HookPoints]]
+* [[ArgumentList|API Class: ArgumentList]]
+* [[DataRegister|API Class: DataRegister]]
+* [[HookContext|API Class: HookContext]]
+* [[HookOrder|API Class: HookOrder]]
 
 ### Additional references for plugin developers (WIP)
 **Examples**
 * [C# Bare bones plugin](javascript::alert("Sorry - this is being implemented"))
 * [LUA plugin examples](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/tree/master/PluginExamples/LUA)
-
-**Classes**
-* [[ArgumentList|API Class: ArgumentList]]
-* [[DataRegister|API Class: DataRegister]]
-* [[HookContext|API Class: HookContext]]
-* [[HookOrder|API Class: HookOrder]]
-* [[Tools|API Class: Tools]]
