@@ -129,39 +129,39 @@ public static void MyCustomCommandCallback(ISender sender, string args)
 ```
 
 ### Full list of server hooks (WIP)
-* [ConfigurationLine](javascript::alert("Sorry - this is being implemented"))
-* [StartDefaultServer](javascript::alert("Sorry - this is being implemented"))
-* [StatusTextChanged](javascript::alert("Sorry - this is being implemented"))
-* [UpdateServer](javascript::alert("Sorry - this is being implemented"))
-* [NewConnection](javascript::alert("Sorry - this is being implemented"))
-* [ServerStateChange](javascript::alert("Sorry - this is being implemented"))
-* [PluginLoadRequest](javascript::alert("Sorry - this is being implemented"))
-* [SendNetData](javascript::alert("Sorry - this is being implemented"))
-* [ConnectionRequestReceived](javascript::alert("Sorry - this is being implemented"))
-* [DisconnectReceived](javascript::alert("Sorry - this is being implemented"))
-* [ServerPassReceived](javascript::alert("Sorry - this is being implemented"))
-* [PlayerPassReceived](javascript::alert("Sorry - this is being implemented"))
-* [PlayerDataReceived](javascript::alert("Sorry - this is being implemented"))
-* [StateUpdateReceived](javascript::alert("Sorry - this is being implemented"))
-* [InventoryItemReceived](javascript::alert("Sorry - this is being implemented"))
-* [ObituaryReceived](javascript::alert("Sorry - this is being implemented"))
-* [PlayerWorldAlteration](javascript::alert("Sorry - this is being implemented"))
-* [ProjectileReceived](javascript::alert("Sorry - this is being implemented"))
-* [ChestOpenReceived](javascript::alert("Sorry - this is being implemented"))
-* [PvpSettingReceived](javascript::alert("Sorry - this is being implemented"))
-* [PartySettingReceived](javascript::alert("Sorry - this is being implemented"))
-* [PlayerEnteringGame](javascript::alert("Sorry - this is being implemented"))
-* [PlayerEnteredGame](javascript::alert("Sorry - this is being implemented"))
-* [PlayerLeftGame](javascript::alert("Sorry - this is being implemented"))
+* [[ConfigurationLine|Hookpoints: ConfigurationLine]]
+* [[StartDefaultServer|Hookpoints: StartDefaultServer]]
+* [[StatusTextChanged|Hookpoints: StatusTextChanged]]
+* [[UpdateServer|Hookpoints: UpdateServer]]
+* [[NewConnection|Hookpoints: NewConnection]]
+* [[ServerStateChange|Hookpoints: ServerStateChange]]
+* [[PluginLoadRequest|Hookpoints: PluginLoadRequest]]
+* [[SendNetData|Hookpoints: SendNetData]]
+* [[ConnectionRequestReceived|Hookpoints: ConnectionRequestReceived]]
+* [[DisconnectReceived|Hookpoints: DisconnectReceived]]
+* [[ServerPassReceived|Hookpoints: ServerPassReceived]]
+* [[PlayerPassReceived|Hookpoints: PlayerPassReceived]]
+* [[PlayerDataReceived|Hookpoints: PlayerDataReceived]]
+* [[StateUpdateReceived|Hookpoints: StateUpdateReceived]]
+* [[InventoryItemReceived|Hookpoints: InventoryItemReceived]]
+* [[ObituaryReceived|Hookpoints: ObituaryReceived]]
+* [[PlayerWorldAlteration|Hookpoints: PlayerWorldAlteration]]
+* [[ProjectileReceived|Hookpoints: ProjectileReceived]]
+* [[ChestOpenReceived|Hookpoints: ChestOpenReceived]]
+* [[PvpSettingReceived|Hookpoints: PvpSettingReceived]]
+* [[PartySettingReceived|Hookpoints: PartySettingReceived]]
+* [[PlayerEnteringGame|Hookpoints: PlayerEnteringGame]]
+* [[PlayerEnteredGame|Hookpoints: PlayerEnteredGame]]
+* [[PlayerLeftGame|Hookpoints: PlayerLeftGame]]
 * [[SignTextSet|HookPoints: SignTextSet]]
 * [[SignTextGet|HookPoints: SignTextGet]]
-* [PluginsLoaded](javascript::alert("Sorry - this is being implemented"))
-* [PlayerTriggeredEvent](javascript::alert("Sorry - this is being implemented"))
-* [PlayerChat](javascript::alert("Sorry - this is being implemented"))
-* [Command](javascript::alert("Sorry - this is being implemented"))
-* [WorldRequestMessage](javascript::alert("Sorry - this is being implemented"))
-* [ProgramStart](javascript::alert("Sorry - this is being implemented"))
-* [StartCommandProcessing](javascript::alert("Sorry - this is being implemented"))
+* [[PluginsLoaded|Hookpoints: PluginsLoaded]]
+* [[PlayerTriggeredEvent|Hookpoints: PlayerTriggeredEvent]]
+* [[PlayerChat|Hookpoints: PlayerChat]]
+* [[Command|Hookpoints: Command]]
+* [[WorldRequestMessage|Hookpoints: WorldRequestMessage]]
+* [[ProgramStart|Hookpoints: ProgramStart]]
+* [[StartCommandProcessing|Hookpoints: StartCommandProcessing]]
 
 ### Additional references for plugin developers (WIP)
 **Examples**
@@ -169,8 +169,8 @@ public static void MyCustomCommandCallback(ISender sender, string args)
 * [LUA plugin examples](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/tree/master/PluginExamples/LUA)
 
 **Classes**
-* [ArgumentList](javascript::alert("Sorry - this is being implemented"))
-* [DataRegister](javascript::alert("Sorry - this is being implemented"))
-* [HookContext](javascript::alert("Sorry - this is being implemented"))
-* [HookOrder](javascript::alert("Sorry - this is being implemented"))
+* [[ArgumentList|API Class: ArgumentList]]
+* [[DataRegister|API Class: DataRegister]]
+* [[HookContext|API Class: HookContext]]
+* [[HookOrder|API Class: HookOrder]]
 * [[Tools|API Class: Tools]]
