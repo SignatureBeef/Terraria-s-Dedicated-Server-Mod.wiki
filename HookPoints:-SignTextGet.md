@@ -1,5 +1,5 @@
 ## Summary
-When any sign text is viewed, this event is triggered.
+When any sign is viewed, this event is triggered.
 ## Object Returned
 
 Data Type | Object    | Description
