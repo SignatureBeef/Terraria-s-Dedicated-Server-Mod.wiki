@@ -9,7 +9,7 @@ The API class `Tools` contains generic functions you will use inside your plugin
 - [[NotifyAllPlayers|API Class: Tools.NotifyAllPlayers()]](string message, Color color, bool writeToConsole = true)
 - [[NotifyAllOps|API Class: Tools.NotifyAllOps()]](string message, bool writeToConsole = true)
 - [[GetPlayerByName|API Class: Tools.GetPlayerByName()]](string name)
-- ActiveNPCCount()
+- [[ActiveNPCCount|API Class: Tools.ActiveNPCCount()]]()
 - IsValidLocation(Vector2 point, bool defaultResist = true)
 - List<Player> FindPlayerByPart(string partName, bool ignoreCase = true)
 - TryGetFirstOnlinePlayer(out Player player)
