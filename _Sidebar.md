@@ -5,7 +5,11 @@
 
 ***
 ## [[API Documentation|API Documentation: Overview]]
-**Classes**
+### Namespaces
+* [[tdsm.api|API Namespace: tdsm.api]]
+* [[tdsm.api.Plugin|API Namespace: tdsm.api.Plugin]]
+
+### Classes
 - [[Tools|API Class: Tools]]
 - [[HookPoints|API-Class: HookPoints]]
 
