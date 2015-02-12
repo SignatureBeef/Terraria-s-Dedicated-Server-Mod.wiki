@@ -2,7 +2,7 @@
 Prints text to the console.
 
 ## Arguments
-WriteLine(string fmt, params object[] args)
+WriteLine(string fmt, params object[] args)  
 WriteLine(Exception e)
 
 ## Example
