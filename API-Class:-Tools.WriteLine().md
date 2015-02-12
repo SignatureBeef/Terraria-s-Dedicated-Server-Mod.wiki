@@ -3,7 +3,7 @@ Prints text to the console.
 ## Arguments
 void WriteLine(string fmt, params object[] args)  
 void WriteLine(Exception e)
-## Example
+## Example(s)
 ```lua
 Tools.WriteLine("Hello World!")
 ```
