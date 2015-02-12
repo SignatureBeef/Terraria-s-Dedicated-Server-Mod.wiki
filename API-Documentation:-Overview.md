@@ -79,6 +79,9 @@ end
 ```
 As you can see the [Hook( ... )] attribute in C# is used to register the event, whereas in LUA you must manually register it inside the plugin's Initialized function.
 
+Note: LUA event callbacks also must return the HookContext object when it is modified; however if you don't touch it then it doesn't matter.
+For example, when you set the HookResult to something other than DEFAULT. 
+
 ### Registering commands
 Adding commands is simple in both syntaxs, and is as simple as calling AddCommand in the Initialized function of your plugin. The only difference is that in order to register a callback a C# pulgin must call [.Calls] and a LUA plugin must call [.LuaCall].
 
