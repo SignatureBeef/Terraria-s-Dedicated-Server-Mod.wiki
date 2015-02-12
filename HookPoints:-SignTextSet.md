@@ -11,6 +11,15 @@ string    | Text      | Text on the sign.
 Sign      | OldSign   | The old sign object?
 
 ## Example
+**C#**  
+```C#
+[Hook(HookOrder.NORMAL)]
+void OnSignTextSet(ref HookContext ctx, ref SignTextSet args)
+{
+	Tools.WriteLine(args.Text);
+}
+
+```
 **Lua**  
 ```Lua
 function YourPlugin:Initialized()
