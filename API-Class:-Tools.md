@@ -4,7 +4,7 @@ The API class `Tools` contains generic functions you will use inside your plugin
 
 ### Functions
 - [[ActiveNPCCount|API Class: Tools.ActiveNPCCount()]]()
-- [[FindPlayerByPart|API Class: Tools.FindPlayerByPart()]]FindPlayerByPart(string partName, bool ignoreCase = true)
+- [[FindPlayerByPart|API Class: Tools.FindPlayerByPart()]](string partName, bool ignoreCase = true)
 - [[GetPlayerByName|API Class: Tools.GetPlayerByName()]](string name)
 - [[IsNPCSummoned|API Class: Tools.IsNPCSummoned()]](int type)
 - [[IsNPCSummoned|API Class: Tools.IsNPCSummoned()]](string name)
