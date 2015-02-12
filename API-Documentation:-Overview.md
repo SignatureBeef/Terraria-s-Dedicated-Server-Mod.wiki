@@ -130,7 +130,7 @@ public static void MyCustomCommandCallback(ISender sender, string args)
     //Your implementation
 }
 ```
-## Namespace
+### Namespaces
 * [[tdsm.api|Namespaces: tdsm.api]]
 * [[tdsm.api.Plugin|Namespaces: tdsm.api.Plugin]]
 
