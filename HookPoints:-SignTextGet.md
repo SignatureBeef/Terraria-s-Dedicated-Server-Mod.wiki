@@ -13,7 +13,7 @@ string    | Text      | Text on the sign.
 **C#**  
 ```C#
 [Hook(HookOrder.NORMAL)]
-void OnSignTextGet(ref HookContext ctx, ref SignTextGet args)
+void OnSignTextGet(ref HookContext ctx, ref HookArgs.SignTextGet args)
 {
 	Tools.WriteLine(args.Text);
 }
