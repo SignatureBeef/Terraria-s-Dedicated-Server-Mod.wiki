@@ -14,7 +14,7 @@ Sign      | OldSign   | The old sign object?
 **C#**  
 ```C#
 [Hook(HookOrder.NORMAL)]
-void OnSignTextSet(ref HookContext ctx, ref SignTextSet args)
+void OnSignTextSet(ref HookContext ctx, ref HookArgs.SignTextSet args)
 {
 	Tools.WriteLine(args.Text);
 }
