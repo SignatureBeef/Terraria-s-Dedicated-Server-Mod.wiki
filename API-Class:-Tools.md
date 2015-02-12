@@ -5,19 +5,19 @@ The API class `Tools` contains generic functions you will use inside your plugin
 ### Functions
 - [[WriteLine|API Class: Tools.WriteLine()]](string fmt, params object[] args)
 - [[WriteLine|API Class: Tools.WriteLine()]]Exception e)
-- SetWriteLineMethod(Action<String, Object[]> method)
+- [[SetWriteLineMethod|API Class: Tools.SetWriteLineMethod()]](Action<String, Object[]> method)
 - [[NotifyAllPlayers|API Class: Tools.NotifyAllPlayers()]](string message, Color color, bool writeToConsole = true)
 - [[NotifyAllOps|API Class: Tools.NotifyAllOps()]](string message, bool writeToConsole = true)
 - [[GetPlayerByName|API Class: Tools.GetPlayerByName()]](string name)
 - [[ActiveNPCCount|API Class: Tools.ActiveNPCCount()]]()
-- IsValidLocation(Vector2 point, bool defaultResist = true)
-- List<Player> FindPlayerByPart(string partName, bool ignoreCase = true)
-- TryGetFirstOnlinePlayer(out Player player)
-- IsNPCSummoned(int type)
-- IsNPCSummoned(string name)
-- TryFindNPCByName(string name, out int id)
-- AvailableNPCSlots
-- UsedNPCSlots
-- AvailableItemSlots
-- UsedItemSlots
-- RuntimePlatform
+- [[IsValidLocation|API Class: Tools.IsValidLocation()]](Vector2 point, bool defaultResist = true)
+- [[List|API Class: Tools.List()]]<Player> FindPlayerByPart(string partName, bool ignoreCase = true)
+- [[TryGetFirstOnlinePlayer|API Class: Tools.TryGetFirstOnlinePlayer()]](out Player player)
+- [[IsNPCSummoned|API Class: Tools.IsNPCSummoned()]](int type)
+- [[IsNPCSummoned|API Class: Tools.IsNPCSummoned()]](string name)
+- [[TryFindNPCByName|API Class: Tools.TryFindNPCByName()]](string name, out int id)
+- [[AvailableNPCSlots|API Class: Tools.AvailableNPCSlots()]]
+- [[UsedNPCSlots|API Class: Tools.UsedNPCSlots()]]
+- [[AvailableItemSlots|API Class: Tools.AvailableItemSlots()]]
+- [[UsedItemSlots|API Class: Tools.UsedItemSlots()]]
+- [[RuntimePlatform|API Class: Tools.RuntimePlatform()]]
