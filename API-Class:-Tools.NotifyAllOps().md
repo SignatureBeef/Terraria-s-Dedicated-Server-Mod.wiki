@@ -4,4 +4,6 @@ Notifies all Operators on the server with a message displayed in the chat window
 void NotifyAllOps(string message, bool writeToConsole = true)
 ## Example
 Write "Hello World!" in chat window and also write it in the console. Note, this does not allow color changes to the text like NotifyAllPlayers.  
-`Tools.NotifyAllPlayers("Hello World!", true)`
+```lua
+Tools.NotifyAllPlayers("Hello World!", true)
+```
