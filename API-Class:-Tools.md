@@ -11,13 +11,15 @@ The API class `Tools` contains generic functions you will use inside your plugin
 - [[GetPlayerByName|API Class: Tools.GetPlayerByName()]](string name)
 - [[ActiveNPCCount|API Class: Tools.ActiveNPCCount()]]()
 - [[IsValidLocation|API Class: Tools.IsValidLocation()]](Vector2 point, bool defaultResist = true)
-- [[List|API Class: Tools.List()]]<Player> FindPlayerByPart(string partName, bool ignoreCase = true)
+- [[FindPlayerByPart|API Class: Tools.FindPlayerByPart()]]FindPlayerByPart(string partName, bool ignoreCase = true)
 - [[TryGetFirstOnlinePlayer|API Class: Tools.TryGetFirstOnlinePlayer()]](out Player player)
 - [[IsNPCSummoned|API Class: Tools.IsNPCSummoned()]](int type)
 - [[IsNPCSummoned|API Class: Tools.IsNPCSummoned()]](string name)
 - [[TryFindNPCByName|API Class: Tools.TryFindNPCByName()]](string name, out int id)
-- [[AvailableNPCSlots|API Class: Tools.AvailableNPCSlots()]]
-- [[UsedNPCSlots|API Class: Tools.UsedNPCSlots()]]
-- [[AvailableItemSlots|API Class: Tools.AvailableItemSlots()]]
-- [[UsedItemSlots|API Class: Tools.UsedItemSlots()]]
-- [[RuntimePlatform|API Class: Tools.RuntimePlatform()]]
+
+### Properties
+- [[AvailableNPCSlots|API Class: Tools.AvailableNPCSlots]]
+- [[UsedNPCSlots|API Class: Tools.UsedNPCSlots]]
+- [[AvailableItemSlots|API Class: Tools.AvailableItemSlots]]
+- [[UsedItemSlots|API Class: Tools.UsedItemSlots]]
+- [[RuntimePlatform|API Class: Tools.RuntimePlatform]]
