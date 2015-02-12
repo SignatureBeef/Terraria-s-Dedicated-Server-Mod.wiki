@@ -153,8 +153,8 @@ public static void MyCustomCommandCallback(ISender sender, string args)
 * [PlayerEnteringGame](javascript::alert("Sorry - this is being implemented"))
 * [PlayerEnteredGame](javascript::alert("Sorry - this is being implemented"))
 * [PlayerLeftGame](javascript::alert("Sorry - this is being implemented"))
-* [SignTextSet](javascript::alert("Sorry - this is being implemented"))
-* [SignTextGet](javascript::alert("Sorry - this is being implemented"))
+* [[SignTextSet| HookPoints: SignTextSet]]
+* [[SignTextGet| HookPoints: SignTextGet]]
 * [PluginsLoaded](javascript::alert("Sorry - this is being implemented"))
 * [PlayerTriggeredEvent](javascript::alert("Sorry - this is being implemented"))
 * [PlayerChat](javascript::alert("Sorry - this is being implemented"))
