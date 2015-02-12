@@ -17,6 +17,7 @@ void OnSignTextGet(ref HookContext ctx, ref SignTextGet args)
 {
 	Tools.WriteLine(args.Text);
 }
+```
 
 **Lua**  
 ```Lua
