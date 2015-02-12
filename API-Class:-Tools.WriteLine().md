@@ -2,8 +2,8 @@
 Prints text to the console.
 
 ## Arguments
-WriteLine(string fmt, params object[] args)  
-WriteLine(Exception e)
+void WriteLine(string fmt, params object[] args)  
+void WriteLine(Exception e)
 
 ## Example
 Tools.WriteLine("Hello World!")
