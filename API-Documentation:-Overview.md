@@ -131,8 +131,8 @@ public static void MyCustomCommandCallback(ISender sender, string args)
 }
 ```
 ### Namespaces
-* [[tdsm.api|Namespaces: tdsm.api]]
-* [[tdsm.api.Plugin|Namespaces: tdsm.api.Plugin]]
+* [[tdsm.api|API Namespace: tdsm.api]]
+* [[tdsm.api.Plugin|API Namespace: tdsm.api.Plugin]]
 
 ### Classes
 * [[Tools|API Class: Tools]]
