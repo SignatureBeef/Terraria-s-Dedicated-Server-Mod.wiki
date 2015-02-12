@@ -7,5 +7,5 @@
 ## [[API Documentation|API Documentation: Overview]]
 **Classes**
 - [[Tools|API Class: Tools]]
-
+- [[HookPoints|API-Class: HookPoints]]
 
