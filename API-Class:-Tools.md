@@ -3,8 +3,8 @@ The API class `Tools` contains generic functions you will use inside your plugin
 **Namespace location**: tdsm.api
 
 ### Functions
-- WriteLine(string fmt, params object[] args)
-- WriteLine(Exception e)
+- [[WriteLine|API Class: Tools.WriteLine()]](string fmt, params object[] args)
+- [[WriteLine|API Class: Tools.WriteLine()]]Exception e)
 - SetWriteLineMethod(Action<String, Object[]> method)
 - NotifyAllPlayers(string message, Color color, bool writeToConsole = true)
 - NotifyAllOps(string message, bool writeToConsole = true)
