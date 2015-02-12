@@ -10,6 +10,14 @@ short     | SignIndex | The sign index.
 string    | Text      | Text on the sign.
 
 ## Example
+**C#**  
+```C#
+[Hook(HookOrder.NORMAL)]
+void OnSignTextGet(ref HookContext ctx, ref SignTextGet args)
+{
+	Tools.WriteLine(args.Text);
+}
+
 **Lua**  
 ```Lua
 function YourPlugin:Initialized()
