@@ -8,7 +8,7 @@ int       | X         | X coordinate of the sign.
 int       | Y         | Y coordinate of the sign.
 short     | SignIndex | The sign index.
 string    | Text      | Text on the sign.
-Sign      | OldSign   | The old sign object?
+Sign      | OldSign   | The old sign object
 
 ## Example
 **C#**  
