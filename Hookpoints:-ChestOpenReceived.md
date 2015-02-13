@@ -4,8 +4,8 @@ When a chest is opened, this event is triggered.
 
 Data Type | Object     | Description
 ----------|------------|------------
-int       | X          | X coordinate of the sign.
-int       | Y          | Y coordinate of the sign.
+int       | X          | X coordinate of the chest.
+int       | Y          | Y coordinate of the chest.
 short     | ChestIndex | The chest index.
 
 ## Example
