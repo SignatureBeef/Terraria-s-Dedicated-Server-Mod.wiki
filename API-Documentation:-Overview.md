@@ -144,5 +144,5 @@ public static void MyCustomCommandCallback(ISender sender, string args)
 
 ### Additional references for plugin developers (WIP)
 **Examples**
-* [C# Bare bones plugin](javascript::alert("Sorry - this is being implemented"))
+* [C# Bare bones plugin](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/tree/master/PluginExamples/C%23/BareBones)
 * [LUA plugin examples](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/tree/master/PluginExamples/LUA)
