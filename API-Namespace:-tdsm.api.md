@@ -9,4 +9,4 @@
 * ProjectileExtensions
 * RuntimePlatform
 * ServerState
-* Tools
+* [[Tools|API Class: Tools]]
