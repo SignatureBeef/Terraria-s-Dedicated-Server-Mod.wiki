@@ -4,7 +4,7 @@
 * HookContext
 * HookOrder
 * HookPoint
-* HookPoints
+* [[HookPoints|API Class: HookPoints]]
 * HookResult
 * LUAPlugin
 * TileSquareForEachResult
