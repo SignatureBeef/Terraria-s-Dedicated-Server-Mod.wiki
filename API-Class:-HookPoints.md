@@ -2,12 +2,17 @@
 
 |HookPoint|Brief Description|
 |---------|-----------------|
-|[[ChestOpenReceived|Hookpoints: ChestOpenReceived]]|Chest Opened.|
+|[[AddBan|Hookpoints: AddBan]]||
+|[[ChestBreakReceived|Hookpoints: ChestBreakReceived]]|Chest broken.|
+|[[ChestOpenReceived|Hookpoints: ChestOpenReceived]]|Chest opened.|
 |[[Command|Hookpoints: Command]]||
 |[[ConfigurationLine|Hookpoints: ConfigurationLine]]||
 |[[ConnectionRequestReceived|Hookpoints: ConnectionRequestReceived]]||
 |[[DisconnectReceived|Hookpoints: DisconnectReceived]]||
 |[[InventoryItemReceived|Hookpoints: InventoryItemReceived]]||
+|[[KillProjectileReceived|Hookpoints: KillProjectileReceived]]||
+|[[LiquidFlowReceived|Hookpoints: LiquidFlowReceived]]||
+|[[NPCSpawn|Hookpoints: NPCSpawn]]||
 |[[NewConnection|Hookpoints: NewConnection]]||
 |[[ObituaryReceived|Hookpoints: ObituaryReceived]]||
 |[[PartySettingReceived|Hookpoints: PartySettingReceived]]||
@@ -33,5 +38,6 @@
 |[[StartDefaultServer|Hookpoints: StartDefaultServer]]||
 |[[StateUpdateReceived|Hookpoints: StateUpdateReceived]]||
 |[[StatusTextChanged|Hookpoints: StatusTextChanged]]||
+|[[TileSquareReceived|Hookpoints: TileSquareReceived]]||
 |[[UpdateServer|Hookpoints: UpdateServer]]||
 |[[WorldRequestMessage|Hookpoints: WorldRequestMessage]]||
