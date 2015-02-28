@@ -14,5 +14,5 @@
   * [[HookPoints|API-Class: HookPoints]]
 
 ***
-## Plugin Help
+## [[Plugin Help|Plugins]]
 * [[Restrict|Plugin: Restrict]]
