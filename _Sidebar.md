@@ -13,3 +13,6 @@
   * [[Tools|API Class: Tools]]
   * [[HookPoints|API-Class: HookPoints]]
 
+***
+## Plugin Help
+* [[Restrict|Plugin: Restrict]]
