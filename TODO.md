@@ -1,3 +1,5 @@
+- [x] Example completed task.
+
 - [ ] Tile memory usage
   - Find a way to get the tile memory usage down`
 
