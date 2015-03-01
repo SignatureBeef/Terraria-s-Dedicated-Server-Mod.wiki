@@ -1,14 +1,14 @@
 >NOTE: Not all information on this page may be correct. TODO: Verify the correctness of information here. It was taken as an almost direct copy/paste from the old TDSM page for it.
 
 ## Contents
-[Description](#description)  
-[Features](#features)  
-[Command Syntax](#command-syntax)  
-[Configuration](#configuration)  
+[Description](#description) | 
+[Features](#features) | 
+[Command Syntax](#command-syntax) | 
+[Configuration](#configuration) | 
 [Registering users manually](#registering-users-manually)  
-[Removing Users](#removing-users)  
-[Toggle Operator Status](#toggle-operator-status)  
-[In-Game Registration](#in-game-registration)  
+[Removing Users](#removing-users) | 
+[Toggle Operator Status](#toggle-operator-status) | 
+[In-Game Registration](#in-game-registration)
 
 ### Description
 Restrict is a general plugin for character name registration and guest privilege restriction.
