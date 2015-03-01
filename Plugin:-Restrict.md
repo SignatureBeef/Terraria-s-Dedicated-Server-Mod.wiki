@@ -3,12 +3,12 @@
 ## Contents
 [Description](#description)  
 [Features](#features)  
-[Command Syntax](#command syntax)  
+[Command Syntax](#command-syntax)  
 [Configuration](#configuration)  
-[Registering users manually](#registering users manually)  
-[Removing Users](#removing users)  
-[Toggle Operator Status](#toggle operator status)  
-[In-Game Registration](#in-game registration)  
+[Registering users manually](#registering-users-manually)  
+[Removing Users](#removing-users)  
+[Toggle Operator Status](#toggle-operator-status)  
+[In-Game Registration](#in-game-registration)  
 
 ### Description
 Restrict is a general plugin for character name registration and guest privilege restriction.
