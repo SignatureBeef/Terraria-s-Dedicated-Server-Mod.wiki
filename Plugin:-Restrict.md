@@ -1,9 +1,19 @@
 >NOTE: Not all information on this page may be correct. TODO: Verify the correctness of information here. It was taken as an almost direct copy/paste from the old TDSM page for it.
 
-## Description
+## Contents
+[Description](#Description)  
+[Features](#Features)  
+[Command Syntax](#Command Syntax)  
+[Configuration](#Configuration)  
+[Registering users manually](#Registering users manually)  
+[Removing Users](#Removing Users)  
+[Toggle Operator Status](#Toggle Operator Status)  
+[In-Game Registration](#In-Game Registration)  
+
+### Description
 Restrict is a general plugin for character name registration and guest privilege restriction.
 
-## Features
+### Features
 * A user registration system allowing users to submit registration requests in-game, that are approved by ops or from the console.
 * Password authentication of registered users upon connection using the server password prompt. (But passwords don't need to be unique.)
 * Automatic opping for registered operator users.
@@ -11,7 +21,7 @@ Restrict is a general plugin for character name registration and guest privilege
 * Restricting guests' ability to close/open doors
 * Fully configurable without restarting the server
 
-## Command syntax
+### Command Syntax
 All console/op commands use the same tokenizer, which splits argument on space-boundaries. To include multiple words as a single argument, surround them with double quotes like this:
 ```
 "foo bar"
@@ -27,7 +37,7 @@ Literal quotes and slashes need to be escaped:
 ```
 The player /reg and /pass commands don't use this and need no escaping.
 
-## Configuration
+### Configuration
 Set the server name that is used for hashing passwords, don't change it after users have been added, because it'll invalidate old passwords.
 ```
 ro --server-id servername
@@ -82,20 +92,20 @@ echo -n "username:servername:password" | sha256sum
 ```
 Otherwise you may find hash calculators online, like this one: http://www.fileformat.info/tool/hash.htm
 
-## Removing users
+### Removing Users
 To unregister:
 ```
 ur name
 ```
 
-## Toggle operator status
+### Toggle Operator Status
 These commands with add or remove the operator status on an existing user.
 ```
 ru -o name
 ru name
 ```
 
-## In-game registration
+### In-Game Registration
 Guests have a chat command available, that allows them to submit a request for registration.
 ```
 /reg password
