@@ -1,4 +1,4 @@
-[Download](https://github.com/D1G1T4L3CH0/TDSM-RenWorld-Plugin/archive/master.zip) | 
+[Download](https://github.com/D1G1T4L3CH0/TDSM-RenWorld-Plugin/releases/tag/release) | 
 [Website](https://d1g1t4l3ch0.github.io/TDSM-RenWorld-Plugin/) | 
 [GitHub](https://github.com/D1G1T4L3CH0/TDSM-RenWorld-Plugin)
 
