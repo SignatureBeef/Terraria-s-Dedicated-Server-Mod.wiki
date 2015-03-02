@@ -7,7 +7,7 @@ This wiki will help you find out how to use TDSM as both an operator and a devel
 _Be sure to check the date on them to know just how new they are and what changes could be expected._
 
 ## Help
-Get help using TDSM.  
+Get help using or developing plugins for TDSM.  
 * **Operators**  
 An _Operator_ is someone who operates the server. To get started with TDSM as an operator, visit this [[page|A Beginner's Guide for TDSM Rebind]] for a simple guide.
 * **Plugin Developers**  
