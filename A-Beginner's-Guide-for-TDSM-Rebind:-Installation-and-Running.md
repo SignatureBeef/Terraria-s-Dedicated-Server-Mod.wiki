@@ -6,6 +6,7 @@ You can find the TDSM download on the [Download Page](https://github.com/DeathCr
 You also need the official dedicated server. TDSM-Rebind patches it to allow the modified behavior. You can find it in your Terraria game directory, or you can [Download It](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/tree/master/Official). All you really need is the **TerrariaServer.exe** file, although the **serverconfig.txt** file can be used as a template for configuring your server. _See [Server Configuration](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/wiki/A-Beginner%27s-Guide-for-TDSM-Rebind:-Server-Configuration) for more information on that._
 ___
 ## Step 2: Patch The Official Server
+`This step being removed in the next release (Build: 002) and is not required in the current pre-release for b2.`  
 In this step the official server will be patched to allow the modified functionality, to make TDSM.
 ### 2a) Place all downloaded files together.
 The TDSM files you download and the official server files should all be placed together in the same directory. You will need to extract the files from the TDSM archive you downloaded.
