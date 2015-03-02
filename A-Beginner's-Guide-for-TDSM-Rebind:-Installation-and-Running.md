@@ -17,7 +17,8 @@ Double click the **tdsm-patcher.exe** file, or in the command prompt type  **tds
 #### Linux
 >Requirement: Mono is required to run the patcher on Linux. If you don't have it or don't want it, you can do it in Windows (add -removeupnp to the command line arguments). If you want to get mono, see the [[Mono|A Beginner's Guide for TDSM Rebind: Mono]] page. You will need it to run the server on linux anyway.
 
-Run the **tdsm-patcher.exe** with mono. You can do it in a terminal emulator like so: **mono  tdsm-patcher.exe**
+Run the **tdsm-patcher.exe** with mono. You can do it in a terminal emulator like so:  
+`mono  tdsm-patcher.exe`
 ___
 ## Step 3: Run It
 At the end of the patching process, you are presented with the option to run the server. You can do that, or choose not to and run it yourself. Of course later, you will not patch it again, so you will need to know how to run it.
