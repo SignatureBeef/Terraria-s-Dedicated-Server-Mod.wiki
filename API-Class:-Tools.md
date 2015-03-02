@@ -17,7 +17,7 @@ The API class `Tools` contains generic functions you will use inside your plugin
 - [[WriteLine|API Class: Tools.WriteLine()]](string fmt, params object[] args)
 - [[WriteLine|API Class: Tools.WriteLine()]]Exception e)
 
-### Properties
+### Variables
 - [[AvailableItemSlots|API Class: Tools.AvailableItemSlots]]
 - [[AvailableNPCSlots|API Class: Tools.AvailableNPCSlots]]
 - [[RuntimePlatform|API Class: Tools.RuntimePlatform]]
