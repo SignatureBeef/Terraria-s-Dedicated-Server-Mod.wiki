@@ -1,2 +1,2 @@
 Renames the world.  
-[Download](https://github.com/D1G1T4L3CH0/TDSM-RenWorld-Plugin)
+[Download](https://d1g1t4l3ch0.github.io/TDSM-RenWorld-Plugin/)
