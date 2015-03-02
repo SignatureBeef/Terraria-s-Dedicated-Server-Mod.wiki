@@ -1,10 +1,9 @@
 ## Welcome to the TDSM wiki!
 This wiki will help you find out how to use TDSM as both an operator and a developer.
 
-## Download
-* [Latest Release](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/releases)
-* [Pre-Release](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/tree/master/Binaries)  
-_Be sure to check the date on them to know just how new they are and what changes could be expected._
+**Download**: 
+[Latest Release](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/releases) | 
+[Pre-Release](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/releases/tag/pre-release)
 
 ## Help
 Get help with using or developing plugins for TDSM.  
