@@ -14,6 +14,6 @@
   * [[HookPoints|API-Class: HookPoints]]
 
 ***
-## [[Plugin Help|Plugins]]
+## [[Plugins]]
 * [[Restrict|Plugin: Restrict]]
 * [[RenWorld|Plugin: RenWorld]]
