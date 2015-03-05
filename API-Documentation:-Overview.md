@@ -1,7 +1,7 @@
 # TDSM API Documentation and Usage
 This page will help you understand how to use the API provided by TDSM.
 
-There are two types of plugins that you can program for TDSM, one being the native C# plugin and the other being LUA which is implemented using [NLua](https://github.com/NLua/NLua). 
+There are three types of plugins that you can program for TDSM; the native C# plugin, LUA which is implemented using [NLua](https://github.com/NLua/NLua), and VB.
 
 _Please note that the LUA plugin implementation very experimental, and may very well change in the future. I'd say nothing too dramatic, maybe from using the export = [plugin].create to fixed functions._
 
