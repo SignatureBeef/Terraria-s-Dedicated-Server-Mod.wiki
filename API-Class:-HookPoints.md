@@ -9,7 +9,7 @@
 |[[ConfigurationLine|Hookpoints: ConfigurationLine]]||
 |[[ConnectionRequestReceived|Hookpoints: ConnectionRequestReceived]]||
 |[[DisconnectReceived|Hookpoints: DisconnectReceived]]||
-|[[InventoryItemReceived|Hookpoints: InventoryItemReceived]]||
+|[[InventoryItemReceived|Hookpoints: InventoryItemReceived]]|Item received to player's inventory.|
 |[[KillProjectileReceived|Hookpoints: KillProjectileReceived]]||
 |[[LiquidFlowReceived|Hookpoints: LiquidFlowReceived]]||
 |[[NPCSpawn|Hookpoints: NPCSpawn]]||
