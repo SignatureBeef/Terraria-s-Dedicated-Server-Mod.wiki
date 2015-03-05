@@ -1,7 +1,7 @@
 # TDSM API Documentation and Usage
 This page will help you understand how to use the API provided by TDSM.
 
-There are three types of plugins that you can program for TDSM; the native C# plugin, LUA which is implemented using [NLua](https://github.com/NLua/NLua), and VB.
+There are three types of plugins that you can program for TDSM; the native C# plugin, LUA which is implemented using [NLua](https://github.com/NLua/NLua), and VB.Net.
 
 _Please note that the LUA plugin implementation very experimental, and may very well change in the future. I'd say nothing too dramatic, maybe from using the export = [plugin].create to fixed functions._
 
@@ -15,7 +15,7 @@ The details are for defining your plugins name, the supported TDSM build and who
 
 **C# Example**
 ```C#
-pubic YourPlugin()
+public YourPlugin()
 {
     this.TDSMBuild = 1;
     this.Version = "1";
@@ -23,6 +23,16 @@ pubic YourPlugin()
     this.Name = "Simple name";
     this.Description = "This plugin does these awesome things!";
 }
+```
+**VB.Net Example**
+```vb.net
+Public Sub New()
+    MyBase.TDSMBuild = 1
+    MyBase.Version = "1"
+    MyBase.Author = "TDSM"
+    MyBase.Name = "Simple name"
+    MyBase.Description = "This plugin does these awesome things!"
+End Sub
 ```
 **LUA Example**
 ```LUA
@@ -58,6 +68,13 @@ void MyFunctionNameThatDoesntMatter(ref HookContext ctx, ref HookArgs.PlayerEnte
 {
     //Your implementation here
 }
+```
+**VB.Net Example**
+```vb.net
+<Hook(HookOrder.NORMAL)> _
+Sub MyFunctionNameThatDoesntMatter(ByRef ctx As HookContext, ByRef args As HookArgs.PlayerEnteredGame)
+    'Your implementation here
+End Sub
 ```
 **LUA Example**
 ```LUA
@@ -103,6 +120,22 @@ public static void MyCustomCommandCallback(ISender sender, ArgumentList args)
 {
     //Your implementation
 }
+```
+**VB.Net Example**
+```vb.net
+Protected Overrides Sub Initialized(state as Object)
+    AddCommand("commandname") _
+        .WithAccessLevel(AccessLevel.PLAYER) _
+        .WithDescription("My command description") _
+        .WithHelpText("Usage:    commandname <name>") _
+        .WithHelpText("          commandname <something else> <maybe more>") _
+        .WithPermissionNode("tdsm.commandname") _
+        .Calls(MyCustomCommandCallback)
+End Sub
+
+Public Shared Sub MyCustomCommandCallback(sender As ISender, args As ArgumentList)
+    'Your implementation
+End Sub
 ```
 **LUA Example**
 ```LUA
