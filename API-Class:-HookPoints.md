@@ -39,5 +39,5 @@
 |[[StateUpdateReceived|Hookpoints: StateUpdateReceived]]||
 |[[StatusTextChanged|Hookpoints: StatusTextChanged]]||
 |[[TileSquareReceived|Hookpoints: TileSquareReceived]]||
-|[[UpdateServer|Hookpoints: UpdateServer]]||
+|[[UpdateServer|Hookpoints: UpdateServer]]|Server update.|
 |[[WorldRequestMessage|Hookpoints: WorldRequestMessage]]||
