@@ -2,6 +2,6 @@ The intention of this guide is to help those new to things like this or anyone w
 
 Below you will find a listing of all the sections of this guide.
 
-* [[Installation And Running|A Beginner's Guide for TDSM Rebind: Installation And Running]]
-* [[Server Configuration|A Beginner's Guide for TDSM Rebind: Server Configuration]]
-* [[Mono|A Beginner's Guide for TDSM Rebind: Mono]]
+* [[Installation And Running|Installation And Running The Server]]
+* [[Server Configuration|Server Configuration]]
+* [[Mono]]
