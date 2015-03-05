@@ -3,7 +3,7 @@ This page will help you understand how to use the API provided by TDSM.
 
 There are three types of plugins that you can program for TDSM; the native C# plugin, LUA which is implemented using [NLua](https://github.com/NLua/NLua), and VB.Net.
 
-_Please note that the LUA plugin implementation very experimental, and may very well change in the future. I'd say nothing too dramatic, maybe from using the export = [plugin].create to fixed functions._
+_Please note that the LUA plugin implementation is very experimental, and may very well change in the future. I'd say nothing too dramatic, maybe from using the export = [plugin].create to fixed functions._
 
 The essentials common between the two types are the Plugin Details which are required for loading your plugin. These details must be set before you can hook into server events or add new commands to the console or player.
 The details are for defining your plugins name, the supported TDSM build and who it's created by. Here's the exact list you need to populate in your constructor:
