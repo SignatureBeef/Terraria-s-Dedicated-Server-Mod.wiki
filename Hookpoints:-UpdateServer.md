@@ -18,7 +18,7 @@ function YourPlugin:Enabled()
 	test.plyr = Tools.GetPlayerByName("PlayerName") -- This simply gets the player object for "PlayerName". I put it in Enabled() for the example, but you probably would want it elsewhere.
 end
 
-function YourPlugin:OnUpdateServer(ctx, args)
+function YourPlugin:OnUpdateServer()
 	if test.plyr ~= nil then
 		if test.plyr.controlRight then
 			Tools.WriteLine("RIGHT")
