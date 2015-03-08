@@ -8,7 +8,7 @@ ___
 ## Run It
 
 #### Windows
-You may run it by double click on the **tdsm.exe** file, or from the command line with **tdsm.exe**.
+You may run it by double click on the **tdsm.exe** file, from the command line with **tdsm.exe** or with a [Batch Script](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/blob/master/Binaries/start-server.cmd) that can automatically restart the server in case of a crash.
 #### Linux
 >Requirement: Mono is required to run the server on Linux. Please see the [[Mono]] page.
 
