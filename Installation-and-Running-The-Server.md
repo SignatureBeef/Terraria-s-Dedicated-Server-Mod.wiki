@@ -2,11 +2,8 @@
 ## Obtaining Server Files
 The first thing you will need to do is get the required files.
 
-### TDSM
-You can find the TDSM download on the [Download Page](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/releases). Click the green button to get the actual files you'll need, you _do not_ need the source.
-
-### Official
-You also need the official dedicated server. TDSM-Rebind patches it to allow the modified behavior. You can find it in your Terraria game directory, or you can [Download It](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/tree/master/Official). All you really need is the **TerrariaServer.exe** file, although the **serverconfig.txt** file can be used as a template for configuring your server. _See [Server Configuration](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/wiki/A-Beginner%27s-Guide-for-TDSM-Rebind:-Server-Configuration) for more information on that._
+You can find the TDSM download on the [Download Page](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/releases).  
+You don't need the 'Source Code', just get the tdsm zip file.
 ___
 
 ## Run It
