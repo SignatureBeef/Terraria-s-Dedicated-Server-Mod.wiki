@@ -15,4 +15,4 @@ You may run it by double click on the **tdsm.exe** file, or from the command lin
 In a terminal emulator, navigate to the TDSM directory and type: **mono tdsm.exe**
 
 ### Server Config File
-If you want to run it without interactively setting up all it's settings each time it starts, you will need to setup a server config file. See [Server Configuration](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/wiki/A-Beginner%27s-Guide-for-TDSM-Rebind:-Server-Configuration) for information of making a new server config file and using it.
+If you want to run it without interactively setting up all it's settings each time it starts, you will need to setup a server config file. See [[Server Configuration|Server Configuration]] for information of making a new server config file and using it.
