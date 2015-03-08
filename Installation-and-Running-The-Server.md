@@ -10,7 +10,7 @@ ___
 #### Windows
 You may run it by double click on the **tdsm.exe** file, or from the command line with **tdsm.exe**.
 #### Linux
->Requirement: Mono is required to run the server on Linux. Please see the [[Mono|A Beginner's Guide for TDSM Rebind: Mono]] page.
+>Requirement: Mono is required to run the server on Linux. Please see the [[Mono]] page.
 
 In a terminal emulator, navigate to the TDSM directory and type: **mono tdsm.exe**
 
