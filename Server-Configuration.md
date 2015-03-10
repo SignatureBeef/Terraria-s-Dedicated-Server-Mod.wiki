@@ -13,8 +13,8 @@ Replace `<config file>` with the name of an actual file, for example: `tdsm.exe 
 On linux, it's basically the same as on windows. You only need to add **mono** to the beginning, before tdsm.exe. For example: `mono tdsm.exe -config <config file>`
 
 ## Additional TDSM Only Properties
-|Property             |Description                     |Default        |Possible Values|
-|---------------------|--------------------------------|:---------------:|:---------------:|
+|Property             |Description         |Default        |Possible Values|
+|---------------------|--------------------|:-------------:|:---------------:|
 |usewhitelist|Enable  the whitelist. The whitelist is stored in whitelist.txt|false|true,false|
 |vanilla-linux|true to enforce the core to only run as a vanilla server under linux|false|true,false|
 |heartbeat|Allows communication to the TDSM server|true|true,false|
