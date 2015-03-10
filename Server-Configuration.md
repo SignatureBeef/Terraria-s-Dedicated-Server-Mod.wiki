@@ -13,35 +13,35 @@ Replace `<config file>` with the name of an actual file, for example: `tdsm.exe 
 On linux, it's basically the same as on windows. You only need to add **mono** to the beginning, before tdsm.exe. For example: `mono tdsm.exe -config <config file>`
 
 ## Additional TDSM Only Properties
-* **usewhitelist=false** [true,false]  
+* **usewhitelist**=false [**true**,**false**]  
 Enable  the whitelist. The whitelist is stored in whitelist.txt
 
-* **vanilla-linux=false** [true,false]  
+* **vanilla-linux**=false [**true**,**false**]  
 true to enforce the core to only run as a vanilla server under linux
 
-* **heartbeat=true** [true,false]  
+* **heartbeat**=true [**true**,**false**]  
 Allows communication to the TDSM server
 
-* **server-list=true** [true,false]  
+* **server-list**=true [**true**,**false**]  
 true to show on the server list
 
-* **server-list-name=TDSM Server** [Text String]  
+* **server-list-name**=TDSM Server [**Text String**]  
 Name on server list
 
-* **server-list-desc=This is an example of the description for use in the TDSM Server List.\n\nHello World!** [Text String]  
+* **server-list-desc**=Server description here.\nNew line here. [**Text String**]  
 Description to use on the server list
 
-* **rcon-bind-address=127.0.0.1:7023** [IP:PORT]  
+* **rcon-bind-address**=127.0.0.1:7023 [**IP:PORT**]  
 Address for the Remote Console server to bind to
 
-* **rcon-hash-nonce=** [Random Text String]  
+* **rcon-hash-nonce**= [**Random Text String**]  
 Remote console random hashing key, set to something completely random. This is used to hash your user/passwords so if you change it will invalidate all logins.
 
-* **web-server-bind-address=127.0.0.1:8448** [IP:PORT]  
+* **web-server-bind-address**=127.0.0.1:8448 [**IP:PORT**]  
 The address that the web server should listen on, to disable simply comment the line out. If you change the port please ensure you change the META TAG tdsm:port in /WebInterface/Files/index.html
 
-* **web-server-serve-files=true** [true,false]  
+* **web-server-serve-files**=true [**true**,**false**]  
 Set to false if you wish to use another application to serve HTML files (such as nginx or apache)
 
-* **web-server-provider=TDSM Rebind Server Host** [Text String]  
+* **web-server-provider**=TDSM Rebind Server Host [**Text String**]  
 The provider/your server name shown to the web user.
