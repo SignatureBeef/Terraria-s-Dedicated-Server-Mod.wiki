@@ -46,11 +46,12 @@ Set to false if you wish to use another application to serve HTML files (such as
 * **web-server-provider**=TDSM Rebind Server Host [**Text String**]  
 The provider/your server name shown to the web user.
 
-* **send-queue-quota**=1024 [**Integer from ?? - ??**]  
+* **send-queue-quota**=1024 [**Integer (recommended between 1024 and 4096)**]  
 Max client queue memory size.
 
-* **overlimit-slots**=1 [**Integer from ?? - ??**]  
+* **overlimit-slots**=1 [**Integer from 0 to maxplayers**]  
 Allows bypassing of the slot queue mechanism when the server reaches the player limit. Note: This is typically implemented by a plugins. For example when used in conjunction with restrict it allows operators to bypass the queue.
+
 ### Notes
 **1:** Default data sent when heartbeat is enabled: Api version, core version, platform, unique identifier (hashed), npc and item definition version, and how many unique players have connected (only the sum of)  
 **2:** Default data sent when server-list is enabled: Port, max players, server name, server description
