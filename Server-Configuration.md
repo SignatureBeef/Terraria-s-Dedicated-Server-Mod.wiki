@@ -47,7 +47,7 @@ Set to false if you wish to use another application to serve HTML files (such as
 The provider/your server name shown to the web user.
 
 * **send-queue-quota**=1024 [**Integer (recommended between 1024 and 4096)**]  
-Max client queue memory size.
+Max client queue memory size. The limit of how much data is queued to be sent to a single client.
 
 * **overlimit-slots**=1 [**Integer from 0 to maxplayers**]  
 Allows bypassing of the slot queue mechanism when the server reaches the player limit. Note: This is typically implemented by a plugins. For example when used in conjunction with restrict it allows operators to bypass the queue.
