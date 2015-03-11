@@ -45,3 +45,9 @@ Set to false if you wish to use another application to serve HTML files (such as
 
 * **web-server-provider**=TDSM Rebind Server Host [**Text String**]  
 The provider/your server name shown to the web user.
+
+* **send-queue-quota**=1024 [**Integer from ?? - ??**]  
+Max client queue memory size
+
+* **overlimit-slots**=1 [**Integer from ?? - ??**]  
+Allows bypassing of the slot queue mechanism when the server reaches the player limit. Note: This is typically implemented by a plugins. For example when used in conjunction with restrict it allows operators to bypass the queue.
