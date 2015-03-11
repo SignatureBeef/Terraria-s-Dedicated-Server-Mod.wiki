@@ -14,25 +14,25 @@ On linux, it's basically the same as on windows. You only need to add **mono** t
 
 ## Additional TDSM Only Properties
 * **usewhitelist**=false [**true**,**false**]  
-Enable  the whitelist. The whitelist is stored in whitelist.txt
+Enable the whitelist. The whitelist is stored in whitelist.txt
 
 * **vanilla-linux**=false [**true**,**false**]  
 true to enforce the core to only run as a vanilla server under linux
 
-* **heartbeat**=true [**true**,**false**]  
-Allows communication to the TDSM server
+* **heartbeat**=true [**true**,**false**] [1](#notes)  
+Allows communication to the TDSM heartbeat server.
 
-* **server-list**=true [**true**,**false**]  
-true to show on the server list
+* **server-list**=true [**true**,**false**] [2](#notes)  
+true to show on the server list. **heartbeat** must be set to **true** or this does nothing.
 
 * **server-list-name**=TDSM Server [**Text String**]  
-Name on server list
+Name on server list.
 
 * **server-list-desc**=Server description here.\nNew line here. [**Text String**]  
-Description to use on the server list
+Description to use on the server list.
 
 * **rcon-bind-address**=127.0.0.1:7023 [**IP:PORT**]  
-Address for the Remote Console server to bind to
+Address for the Remote Console server to bind to.
 
 * **rcon-hash-nonce**= [**Random Text String**]  
 Remote console random hashing key, set to something completely random. This is used to hash your user/passwords so if you change it will invalidate all logins.
@@ -41,13 +41,16 @@ Remote console random hashing key, set to something completely random. This is u
 The address that the web server should listen on, to disable simply comment the line out. If you change the port please ensure you change the META TAG tdsm:port in /WebInterface/Files/index.html
 
 * **web-server-serve-files**=true [**true**,**false**]  
-Set to false if you wish to use another application to serve HTML files (such as nginx or apache)
+Set to false if you wish to use another application to serve HTML files (such as nginx or apache).
 
 * **web-server-provider**=TDSM Rebind Server Host [**Text String**]  
 The provider/your server name shown to the web user.
 
 * **send-queue-quota**=1024 [**Integer from ?? - ??**]  
-Max client queue memory size
+Max client queue memory size.
 
 * **overlimit-slots**=1 [**Integer from ?? - ??**]  
 Allows bypassing of the slot queue mechanism when the server reaches the player limit. Note: This is typically implemented by a plugins. For example when used in conjunction with restrict it allows operators to bypass the queue.
+### Notes
+**1:** Default data sent when heartbeat is enabled: Api version, core version, platform, unique identifier (hashed), npc and item definition version, and how many unique players have connected (only the sum of)  
+**2:** Default data sent when server-list is enabled: Port, max players, server name, server description
