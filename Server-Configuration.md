@@ -52,6 +52,10 @@ Max client queue memory size. The limit of how much data is queued to be sent to
 * **overlimit-slots**=1 [**Integer from 0 to maxplayers**]  
 Allows bypassing of the slot queue mechanism when the server reaches the player limit. Note: This is typically implemented by a plugins. For example when used in conjunction with restrict it allows operators to bypass the queue.
 
+* **server-list-domain**=tdsm.org [**domain.tld**]  
+NOTE: _Only in pre-release or upcoming build 003 release._  
+Instead of displaying the IP, opt to display your own domain.
+
 ### Notes
 **1:** Default data sent when heartbeat is enabled: Api version, core version, platform, unique identifier (hashed), npc and item definition version, and how many unique players have connected (only the sum of)  
 **2:** Default data sent when server-list is enabled: Port, max players, server name, server description
