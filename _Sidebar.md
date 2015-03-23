@@ -2,6 +2,7 @@
 * [[Installation And Running|Installation And Running The Server]]
 * [[Server Configuration|Server Configuration]]
 * [[Mono]]
+* [[Console Commands]]
 
 ***
 ## [[API Documentation|API Documentation: Overview]]
