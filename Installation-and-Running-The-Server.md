@@ -13,6 +13,7 @@ You may run it by double click on the **tdsm.exe** file, from the command line w
 >Requirement: Mono is required to run the server on Linux. Please see the [[Mono]] page.
 
 In a terminal emulator, navigate to the TDSM directory and type: **mono tdsm.exe**
+___
 
 ### Server Config File
 If you want to run it without interactively setting up all it's settings each time it starts, you will need to setup a server config file. See [[Server Configuration|Server Configuration]] for information of making a new server config file and using it.
