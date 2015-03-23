@@ -1,4 +1,4 @@
-## [[A Beginner's Guide for TDSM-Rebind|A Beginner's Guide for TDSM-Rebind]]
+## TDSM How-To
 * [[Installation And Running|Installation And Running The Server]]
 * [[Server Configuration|Server Configuration]]
 * [[Mono]]
