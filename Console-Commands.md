@@ -173,6 +173,7 @@ Save world and configuration data
 Say a message from the server
 
 ## serverlist
+_(not available in release version, yet)_  
 Manages the heartbeat and server list
 
 ## settle
