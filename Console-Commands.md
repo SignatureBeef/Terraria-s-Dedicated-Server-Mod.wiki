@@ -40,7 +40,7 @@
 | save                  | Save the game world. |
 | save-all              | Save world and configuration data |
 | say                   | Say a message from the server |
-| serverlist            | _(not available in release version, yet)_   |Manages the heartbeat and server list
+| serverlist            | _(not available in release version, yet)_ Manages the heartbeat and server list
 | settle                | Settle all water. |
 | spawnboss             | Spawn a boss |
 | spawnnpc              | Spawns NPCs |
