@@ -4,6 +4,7 @@
 * [[Mono]]
 * [[Console Commands]]
 * [[Items]]
+* [[NPCs]]
 
 ***
 ## [[API Documentation|API Documentation: Overview]]
