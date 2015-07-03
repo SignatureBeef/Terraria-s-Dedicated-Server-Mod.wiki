@@ -1,3 +1,7 @@
+Here is a list of the items with ids available. This may be useful for the give command and maybe some other things.
+
+> This is copied directly from [item.xml](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/blob/master/tdsm-core/Definitions/item.xml). It may not be kept up to date as much as item.xml. So just make sure you check the last edit date on this page and compare it with the latest TDSM release date.
+
 | Name		| Id |
 |---------------|------|
 | '0' Statue		| 2702 |
