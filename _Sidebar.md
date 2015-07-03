@@ -3,6 +3,7 @@
 * [[Server Configuration|Server Configuration]]
 * [[Mono]]
 * [[Console Commands]]
+* [[Items]]
 
 ***
 ## [[API Documentation|API Documentation: Overview]]
