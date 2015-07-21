@@ -1,6 +1,6 @@
 The server can be pre-configured with certain settings such as port, world file to use, and password so that you do not need to specify them at run time or interactively with the server. You can however specify them on the command line instead. I won't go into a whole lot of detail on this subject here, because it's mostly done for us already on the official [Terraria Wiki](http://terraria.gamepedia.com/Server). So refer to that page to actually configure your server. Here, you will learn about how to run the server with the configuration file, and it's mainly here to note any differences or additions to the config file from the official one.
 
-You can download the [officieal Terraria server config file](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/blob/master/Official/serverconfig.txt).  
+You can download the [official Terraria server config file](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/blob/master/Official/serverconfig.txt).  
 Or download the [TDSM config file](https://github.com/DeathCradle/Terraria-s-Dedicated-Server-Mod/blob/master/Binaries/server.config) with all the additional TDSM options added.
 
 ## Run With Config File
