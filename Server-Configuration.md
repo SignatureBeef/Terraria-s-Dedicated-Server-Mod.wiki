@@ -12,3 +12,8 @@ Replace `<config file>` with the name of an actual file, for example: `tdsm.exe 
 >Requirement: Mono is required to run the server on Linux. Please see the [[Mono|A Beginner's Guide for TDSM Rebind: Mono]] page.
 
 On linux, it's basically the same as on windows. You only need to add **mono** to the beginning, before tdsm.exe. For example: `mono tdsm.exe -config <config file>`
+
+## Command Line
+The -config option is a command line option, there are others such as -world that allow you to specify world right on the command line if you prefer to do it that way. Just remember that if you don't use a config file, you will be using defaults for all the TDSM specific options.
+
+[Command Line Options](http://terraria.gamepedia.com/Server#Command_line_parameters) (from gamepedia.com)
