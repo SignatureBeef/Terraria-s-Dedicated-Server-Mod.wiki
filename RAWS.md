@@ -1,3 +1,5 @@
 ## RAWS - Remote Admin Web Server
 
-PLACEHOLDER PAGE
+PLACEHOLDER PAGE  
+For future feature.  
+**NOT IMPLEMENTED YET!**
