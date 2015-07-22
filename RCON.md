@@ -13,3 +13,10 @@ Replace `<name>` with the username and replace `<password>` with the user's pass
 `rcon add JohnDoe JohnsWeakPassword`
 
 Users with RCON access have the same access as server operators! So be careful who you trust.
+
+### Connect
+RCON is a Telnet server. You only need to use a telnet client.
+#### Windows
+You can use the `telnet` command or download and use a client like [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html). Read some guides on using [PuTTY](http://www.webmasters-central.com/tutorials/how-to-telnet-server-using-putty-ssh-client/) or the [telnet](http://www.7tutorials.com/how-install-use-telnet-client-windows-7-windows-81) command.
+#### Linux
+You can use the `telnet` command. There are also GUI telnet clients you can get. 
