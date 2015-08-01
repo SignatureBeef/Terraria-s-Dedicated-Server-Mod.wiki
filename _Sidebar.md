@@ -14,8 +14,8 @@
 ***
 ## [[API Documentation|API Documentation: Overview]]
 * Namespaces  
-  * [[tdsm.api|API Namespace: tdsm.api]]
-  * [[tdsm.api.Plugin|API Namespace: tdsm.api.Plugin]]
+  * [[TDSM.API|API Namespace: tdsm.api]]
+  * [[TDSM.API.Plugin|API Namespace: tdsm.api.Plugin]]
 
 * Classes
   * [[Tools|API Class: Tools]]
