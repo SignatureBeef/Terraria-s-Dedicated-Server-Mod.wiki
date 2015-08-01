@@ -8,7 +8,6 @@ You don't need the 'Source Code', just get the tdsm archive (top download).
 #### Unstable Build
 > Warning: This option is for those looking for early access to the next stable release and that also understand this build may be severely crippled and have game breaking bugs. Please be aware this is not intended for a production server.
 
-**Supports Terraria v1.3**  
 You can get the latest files from the last commit to the repo in the **Binaries** directory. Just go to the repo home page and click Download ZIP and extract that. Look for the Binaries directory. You can even run it right from there. Of course you can also clone the repo and just pull the new files any time you like.
 ___
 
