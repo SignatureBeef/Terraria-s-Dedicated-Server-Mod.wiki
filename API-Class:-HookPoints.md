@@ -1,4 +1,4 @@
-**Namespace location**: tdsm.api.Plugin
+**Namespace location**: TDSM.API.Plugin
 
 |HookPoint|Brief Description|
 |---------|-----------------|
