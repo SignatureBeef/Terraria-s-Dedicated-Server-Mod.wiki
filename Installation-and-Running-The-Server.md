@@ -26,3 +26,6 @@ If you want to run it without interactively setting up all it's settings each ti
 
 ### Console Commands
 In order to manage the server as a server operator, you should know about the commands you can use in the console. The commands can be used either locally on the console window or remotely with [[RCON]]. You can discover the commands you can use with the `help` command on your own or you can take a look at the [[Console Commands]] wiki page for a more detailed listing and help with each command.
+
+### Permissions
+After it's all setup and running, you may want to add permissions for certain users or groups. You can learn more about that on the [[Permissions]] wiki page. If you are looking for Restrictions such as tile edit blocking and such, see the [[Restrict|Plugin: Restrict]] plugin wiki page.
