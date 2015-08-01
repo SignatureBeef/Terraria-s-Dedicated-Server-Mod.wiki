@@ -1,6 +1,6 @@
 The API class `Tools` contains generic functions you will use inside your plugin. For example it contains the common WriteLine method (which we urge you use) and even functions for finding players.
 
-**Namespace location**: tdsm.api
+**Namespace location**: TDSM.API
 
 ### Functions
 - [[ActiveNPCCount|API Class: Tools.ActiveNPCCount()]]()
