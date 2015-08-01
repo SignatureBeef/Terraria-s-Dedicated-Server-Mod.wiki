@@ -5,6 +5,7 @@
 * [[Console Commands]]
 * [[Remote Console|RCON]]
 * [[Remote Admin Web Server|RAWS]]
+* [[Permissions]]
 
 ***
 ## Data Lists
