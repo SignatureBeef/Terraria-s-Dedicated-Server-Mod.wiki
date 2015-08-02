@@ -12,6 +12,11 @@ The files you need are located in the Connectors directory in your TDSM installa
   - **tdsm-sqlite-connector.dll**  
     This is just a flatfile database version. Copy this one if you don't have MySQL on your server or don't need/want it.
 
+#### Configuration
+You will need to enable which you want to use in the configuration file before it will work.
+
+***
+
 ## Users
 In order to assign any player permission to use any commands on the server, you must first add them into the permission system.
 #### Adding And Removing
@@ -19,6 +24,8 @@ In order to assign any player permission to use any commands on the server, you 
 Nodes are basically special text strings which the permission system uses to know which commands you want to allow or deny. An example of a node looks like this; `tdsm.give`. That node would give the ability to use the `/give` command.
 #### Groups
 Groups are explained in more detail below.
+
+***
 
 ## Groups
 Groups give the ability to assign certain sets of permissions for particular users. For example, you might want Guests to be able to use just one command so they can request registration on the server. And you may want Registered users to have a certain set of commands they can use. Of course you'l want Admins to have full or nearly full access.
