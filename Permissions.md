@@ -11,6 +11,7 @@ The files you need are located in the Connectors directory in your TDSM installa
     For MySQL. If you plan to use MySQL on your server, copy this one.
   - **tdsm-sqlite-connector.dll**  
     This is just a flatfile database version. Copy this one if you don't have MySQL on your server or don't need/want it.
+    _Note, when using windows you will also need to copy both the sqlite3.def and sqlite3.dll to live beside tdsm.exe_
 
 #### Configuration
 You will need to enable which you want to use in the configuration file before it will work.
