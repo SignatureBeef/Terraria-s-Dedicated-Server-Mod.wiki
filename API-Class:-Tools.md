@@ -1,4 +1,4 @@
-The API class `Tools` contains generic functions you will use inside your plugin. For example it contains the common WriteLine method (which we urge you use) and even functions for finding players.
+The API class `Tools` contains generic functions you will use inside your plugin. For example it contains the common ProgramLog.Log() method and even functions for finding players.
 
 **Namespace location**: TDSM.API
 
@@ -14,8 +14,6 @@ The API class `Tools` contains generic functions you will use inside your plugin
 - [[SetWriteLineMethod|API Class: Tools.SetWriteLineMethod()]](Action<String, Object[]> method)
 - [[TryFindNPCByName|API Class: Tools.TryFindNPCByName()]](string name, out int id)
 - [[TryGetFirstOnlinePlayer|API Class: Tools.TryGetFirstOnlinePlayer()]](out Player player)
-- [[WriteLine|API Class: Tools.WriteLine()]](string fmt, params object[] args)
-- [[WriteLine|API Class: Tools.WriteLine()]]Exception e)
 
 ### Variables
 - [[AvailableItemSlots|API Class: Tools.AvailableItemSlots]]
