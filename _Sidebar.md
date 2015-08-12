@@ -16,6 +16,7 @@
 ## [[API Documentation|API Documentation: Overview]]
 * Namespaces  
   * [[TDSM.API|API Namespace: TDSM.API]]
+  * [[TDSM.API.Logging|API Namespace TDSM.API.Logging]]
   * [[TDSM.API.Plugin|API Namespace: TDSM.API.Plugin]]
 
 * Classes
